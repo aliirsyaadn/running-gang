@@ -1,0 +1,14 @@
+
+> running-gang@0.1.0 start
+> next start
+
+⨯ Failed to start server
+Error: listen EADDRINUSE: address already in use :::3458
+    at <unknown> (Error: listen EADDRINUSE: address already in use :::3458)
+    at new Promise (<anonymous>) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 3458
+}
