@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Running Gang - Documentation</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      font-size: 14px;
+    }
+    h1 {
+      font-size: 28px;
+      color: #f97316;
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 3px solid #f97316;
+    }
+    h2 {
+      font-size: 20px;
+      color: #1f2937;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    h3 {
+      font-size: 16px;
+      color: #374151;
+      margin-top: 20px;
+      margin-bottom: 10px;
+    }
+    p {
+      margin-bottom: 12px;
+    }
+    ul, ol {
+      margin-bottom: 15px;
+      padding-left: 25px;
+    }
+    li {
+      margin-bottom: 5px;
+    }
+    code {
+      background: #f3f4f6;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'Monaco', 'Menlo', monospace;
+      font-size: 12px;
+    }
+    pre {
+      background: #1f2937;
+      color: #e5e7eb;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 15px 0;
+      font-size: 12px;
+    }
+    pre code {
+      background: none;
+      padding: 0;
+      color: inherit;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+      font-size: 13px;
+    }
+    th, td {
+      border: 1px solid #e5e7eb;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background: #f9fafb;
+      font-weight: 600;
+    }
+    blockquote {
+      border-left: 4px solid #f97316;
+      padding-left: 15px;
+      margin: 15px 0;
+      color: #6b7280;
+      font-style: italic;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #e5e7eb;
+      margin: 30px 0;
+    }
+    a {
+      color: #f97316;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .cover {
+      text-align: center;
+      padding: 100px 20px;
+      page-break-after: always;
+    }
+    .cover h1 {
+      font-size: 48px;
+      border: none;
+      margin-bottom: 20px;
+    }
+    .cover p {
+      font-size: 18px;
+      color: #6b7280;
+    }
+    .toc {
+      page-break-after: always;
+    }
+    .toc h2 {
+      margin-top: 0;
+    }
+    .toc ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .toc li {
+      padding: 8px 0;
+      border-bottom: 1px dotted #e5e7eb;
+    }
+    @media print {
+      body {
+        font-size: 11px;
+      }
+      h1 { font-size: 24px; }
+      h2 { font-size: 18px; page-break-after: avoid; }
+      h3 { font-size: 14px; page-break-after: avoid; }
+      pre { font-size: 10px; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Cover Page -->
+<div class="cover">
+  <h1>🏃‍♂️ Running Gang</h1>
+  <p><strong>Technical Documentation</strong></p>
+  <p style="margin-top: 30px;">Website Komunitas Lari Casual Indonesia</p>
+  <p style="margin-top: 50px; font-size: 14px;">
+    Live URL: <a href="https://run.aliirsyaadn.com">https://run.aliirsyaadn.com</a>
+  </p>
+  <p style="margin-top: 100px; color: #9ca3af; font-size: 12px;">
+    Version 1.0 | February 2026<br>
+    Created by Ice Bear 🐻‍❄️
+  </p>
+</div>
+
+<!-- Table of Contents -->
+<div class="toc">
+  <h2>Table of Contents</h2>
+  <ul>
+    <li><strong>1. Overview</strong> — Project introduction & features</li>
+    <li><strong>2. Tech Stack</strong> — Technologies used</li>
+    <li><strong>3. Project Structure</strong> — File organization</li>
+    <li><strong>4. Features</strong> — Implemented & planned features</li>
+    <li><strong>5. Design System</strong> — Colors, typography, guidelines</li>
+    <li><strong>6. Architecture</strong> — System & component architecture</li>
+    <li><strong>7. Development</strong> — Local setup guide</li>
+    <li><strong>8. Deployment</strong> — Production deployment</li>
+    <li><strong>9. Content Guide</strong> — How to update content</li>
+    <li><strong>10. Troubleshooting</strong> — Common issues & fixes</li>
+  </ul>
+</div>
+
+<!-- Content -->
+<h1>1. Overview</h1>
+<p>Running Gang adalah platform untuk komunitas lari casual di Indonesia. Website ini menyediakan landing page, informasi event, gallery, blog, dan form registrasi member.</p>
+
+<h3>Tagline</h3>
+<blockquote>"Lari Bareng, Sehat Bareng"</blockquote>
+
+<h3>Target Audience</h3>
+<ul>
+  <li>Casual joggers</li>
+  <li>Pemula yang ingin mulai lari</li>
+  <li>Siapa saja yang ingin komunitas lari tanpa tekanan</li>
+</ul>
+
+<hr>
+
+<h1>2. Tech Stack</h1>
+<table>
+  <tr><th>Technology</th><th>Purpose</th></tr>
+  <tr><td><strong>Next.js 16</strong></td><td>React framework dengan App Router</td></tr>
+  <tr><td><strong>TypeScript</strong></td><td>Type-safe development</td></tr>
+  <tr><td><strong>Tailwind CSS</strong></td><td>Utility-first styling</td></tr>
+  <tr><td><strong>Cloudflare Tunnel</strong></td><td>Secure deployment</td></tr>
+</table>
+
+<hr>
+
+<h1>3. Project Structure</h1>
+<pre><code>running-gang/
+├── app/
+│   ├── layout.tsx      # Root layout dengan metadata
+│   ├── page.tsx        # Landing page (homepage)
+│   └── globals.css     # Global styles
+├── public/             # Static assets
+├── docs/               # Documentation
+├── package.json
+├── tailwind.config.ts
+├── tsconfig.json
+└── README.md</code></pre>
+
+<hr>
+
+<h1>4. Features</h1>
+
+<h3>✅ Implemented</h3>
+<ol>
+  <li><strong>Landing Page (Hero Section)</strong>
+    <ul>
+      <li>Headline dengan tagline</li>
+      <li>Call-to-action button</li>
+      <li>Animated background shapes</li>
+      <li>Stats display (members, total KM, events)</li>
+    </ul>
+  </li>
+  <li><strong>About Section</strong> — Core values: Fun First, Supportive Community, No Pressure</li>
+  <li><strong>Events Section</strong> — Upcoming events dengan tanggal dan RSVP button</li>
+  <li><strong>Gallery Section</strong> — Grid layout untuk foto (placeholder)</li>
+  <li><strong>Blog Section</strong> — Article preview cards</li>
+  <li><strong>Join/Registration Section</strong> — Form fields: Nama, Email, Kota, Level</li>
+  <li><strong>Footer</strong> — Logo, social links, copyright</li>
+</ol>
+
+<h3>🔜 Planned Features</h3>
+<ul>
+  <li>Database integration (Supabase)</li>
+  <li>Functional registration form</li>
+  <li>WhatsApp group auto-join</li>
+  <li>Dynamic event calendar</li>
+  <li>Gallery dengan real photos</li>
+  <li>Blog dengan MDX content</li>
+  <li>Admin dashboard</li>
+</ul>
+
+<hr>
+
+<h1>5. Design System</h1>
+
+<h3>Colors</h3>
+<table>
+  <tr><th>Color</th><th>Hex</th><th>Usage</th></tr>
+  <tr><td>Orange (Primary)</td><td><code>#f97316</code></td><td>Buttons, accents</td></tr>
+  <tr><td>Yellow (Secondary)</td><td><code>#facc15</code></td><td>Secondary highlights</td></tr>
+  <tr><td>Gray 900</td><td><code>#111827</code></td><td>Main background</td></tr>
+  <tr><td>Gray 800</td><td><code>#1f2937</code></td><td>Cards, sections</td></tr>
+  <tr><td>White</td><td><code>#ffffff</code></td><td>Text</td></tr>
+</table>
+
+<h3>Typography</h3>
+<ul>
+  <li><strong>Font:</strong> Inter (Google Fonts)</li>
+  <li><strong>Headings:</strong> Bold/Black weight</li>
+  <li><strong>Body:</strong> Regular weight</li>
+</ul>
+
+<h3>Style Guidelines</h3>
+<ul>
+  <li>Sporty, energetic vibe</li>
+  <li>Dark theme dengan warna vibrant</li>
+  <li>Mobile-first responsive design</li>
+  <li>Rounded corners (xl, 2xl)</li>
+  <li>Gradient backgrounds</li>
+  <li>Hover animations</li>
+</ul>
+
+<hr>
+
+<h1>6. Architecture</h1>
+
+<h3>System Overview</h3>
+<pre><code>INTERNET
+    ↓
+CLOUDFLARE EDGE (SSL, DDoS protection, CDN)
+    ↓
+CLOUDFLARE TUNNEL (icebearbaby)
+    ↓
+SERVER (Next.js on port 3458)</code></pre>
+
+<h3>Component Architecture</h3>
+<pre><code>app/
+├── layout.tsx          # Root layout
+│   ├── Metadata        # SEO tags
+│   ├── Font loading    # Inter font
+│   └── Body wrapper
+│
+└── page.tsx            # Homepage
+    ├── Navigation      # Fixed top nav
+    ├── Hero Section    # Main landing
+    ├── About Section   # Core values
+    ├── Events Section  # Upcoming runs
+    ├── Gallery Section # Photo grid
+    ├── Blog Section    # Article previews
+    ├── Join Section    # Registration form
+    └── Footer</code></pre>
+
+<hr>
+
+<h1>7. Development</h1>
+
+<h3>Prerequisites</h3>
+<ul>
+  <li>Node.js 18+</li>
+  <li>npm</li>
+  <li>Git</li>
+</ul>
+
+<h3>Local Development</h3>
+<pre><code># Clone repository
+git clone &lt;repository-url&gt;
+cd running-gang
+
+# Install dependencies
+npm install
+
+# Run development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm run start</code></pre>
+
+<hr>
+
+<h1>8. Deployment</h1>
+
+<h3>Current Setup</h3>
+<ul>
+  <li><strong>URL:</strong> https://run.aliirsyaadn.com</li>
+  <li><strong>Server:</strong> Ali's Linux server</li>
+  <li><strong>Port:</strong> 3458</li>
+  <li><strong>Tunnel:</strong> Cloudflare (icebearbaby)</li>
+</ul>
+
+<h3>Cloudflare Tunnel Config</h3>
+<p>Location: <code>/etc/cloudflared/config.yml</code></p>
+<pre><code>ingress:
+  - hostname: run.aliirsyaadn.com
+    service: http://localhost:3458</code></pre>
+
+<h3>Restart Server</h3>
+<pre><code># Kill existing process
+pkill -f "next-server.*3458"
+
+# Rebuild
+npm run build
+
+# Start
+PORT=3458 npm run start &</code></pre>
+
+<hr>
+
+<h1>9. Content Guide</h1>
+
+<h3>Update Events</h3>
+<p>Edit <code>app/page.tsx</code>, cari section <code>id="events"</code>:</p>
+<pre><code>&lt;div className="bg-orange-500"&gt;
+  &lt;div className="text-2xl font-black"&gt;15&lt;/div&gt;  {/* Tanggal */}
+  &lt;div className="text-xs"&gt;FEB&lt;/div&gt;              {/* Bulan */}
+&lt;/div&gt;
+&lt;h3&gt;Sunday Morning Run&lt;/h3&gt;                     {/* Judul */}
+&lt;p&gt;GBK, Jakarta&lt;/p&gt;                             {/* Lokasi */}</code></pre>
+
+<h3>Add Real Photos to Gallery</h3>
+<ol>
+  <li>Compress foto (max 500KB per foto)</li>
+  <li>Upload ke <code>public/images/gallery/</code></li>
+  <li>Edit <code>app/page.tsx</code> section gallery</li>
+</ol>
+
+<hr>
+
+<h1>10. Troubleshooting</h1>
+
+<h3>Site Not Loading</h3>
+<pre><code># Check server
+curl -I https://run.aliirsyaadn.com
+
+# Check tunnel
+sudo systemctl status cloudflared
+
+# Check process
+ps aux | grep next</code></pre>
+
+<h3>Build Errors</h3>
+<pre><code># Clear cache and rebuild
+rm -rf .next node_modules
+npm install
+npm run build</code></pre>
+
+<h3>Port Already in Use</h3>
+<pre><code>lsof -i :3458
+kill &lt;PID&gt;</code></pre>
+
+<hr>
+
+<h2>Contact</h2>
+<ul>
+  <li><strong>Community:</strong> Running Gang Indonesia</li>
+  <li><strong>Technical:</strong> @icebearbaby_bot (Telegram)</li>
+  <li><strong>Ali:</strong> @aliirsyaadn (Telegram)</li>
+</ul>
+
+<hr>
+
+<p style="text-align: center; color: #9ca3af; margin-top: 50px;">
+  © 2026 Running Gang. All rights reserved.<br>
+  Documentation by Ice Bear 🐻‍❄️
+</p>
+
+</body>
+</html>

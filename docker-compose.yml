@@ -1,0 +1,7 @@
+services:
+  running-gang:
+    build: .
+    container_name: running-gang
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3458:3000"
